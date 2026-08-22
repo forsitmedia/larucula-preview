@@ -1,0 +1,13 @@
+{
+  "name": "La Rúcula",
+  "short_name": "La Rúcula",
+  "description": "Cozinha italiana em Lisboa e Oeiras.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf8f3",
+  "theme_color": "#4e5a3d",
+  "icons": [
+    {"src": "assets/icons/favicon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/icons/favicon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

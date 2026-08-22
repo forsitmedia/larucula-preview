@@ -1,0 +1,33 @@
+{
+  "name": "La Rúcula",
+  "url": "https://www.larucula.pt",
+  "email": "",
+  "instagram": "https://www.instagram.com/larucula_restaurante/",
+  "facebook": "https://www.facebook.com/restaurantelarucula/",
+  "locations": [
+    {
+      "name": "Parque das Nações",
+      "short": "Parque das Nações",
+      "address": "Rua da Pimenta, 29A · 1990-254 Lisboa",
+      "phone": "+351 218 922 747",
+      "tel": "+351218922747",
+      "map": "https://www.google.com/maps/search/?api=1&query=La+Rucula+Rua+da+Pimenta+29A+Lisboa"
+    },
+    {
+      "name": "Paço de Arcos",
+      "short": "Paço de Arcos",
+      "address": "Praça 5 de Outubro, 12A · 2770-029 Paço de Arcos",
+      "phone": "+351 214 063 266",
+      "tel": "+351214063266",
+      "map": "https://www.google.com/maps/search/?api=1&query=La+Rucula+Praca+5+de+Outubro+12A+Paco+de+Arcos"
+    },
+    {
+      "name": "World Trade Center",
+      "short": "WTC Carnaxide",
+      "address": "World Trade Center · Carnaxide",
+      "phone": "+351 211 525 324",
+      "tel": "+351211525324",
+      "map": "https://www.google.com/maps/search/?api=1&query=La+Rucula+World+Trade+Center+Carnaxide"
+    }
+  ]
+}

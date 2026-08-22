@@ -1,0 +1,690 @@
+[
+  {
+    "id": "entradas",
+    "number": "01",
+    "title": "Para começar",
+    "subtitle": "Coperto, sopas e antipasti",
+    "image": "/images/menu-antipasti.webp",
+    "imageAlt": "Entrada quente servida com pão de alho",
+    "extraImages": [
+      {
+        "src": "/images/menu-carpaccio.webp",
+        "alt": "Carpaccio com rúcula e parmesão",
+        "number": "02"
+      }
+    ],
+    "groups": [
+      {
+        "title": "Coperto",
+        "compact": true,
+        "items": [
+          {
+            "name": "Pão",
+            "price": "0,50 €"
+          },
+          {
+            "name": "Manteiga",
+            "price": "0,70 €"
+          },
+          {
+            "name": "Azeitonas",
+            "price": "1,00 €"
+          },
+          {
+            "name": "Grissinos",
+            "price": "0,95 €"
+          }
+        ]
+      },
+      {
+        "title": "Antipasti",
+        "items": [
+          {
+            "name": "Zuppa alla Rúcula",
+            "price": "4,50 €"
+          },
+          {
+            "name": "Zuppa al Pomodoro",
+            "price": "4,90 €"
+          },
+          {
+            "name": "Pane all’Aglio",
+            "price": "4,90 €"
+          },
+          {
+            "name": "Pane all’Aglio e Formaggio",
+            "price": "5,90 €"
+          },
+          {
+            "name": "Provolone al Forno",
+            "price": "9,90 €"
+          },
+          {
+            "name": "Grana Padano",
+            "price": "8,90 €"
+          },
+          {
+            "name": "Funghi all’Aglio",
+            "price": "9,90 €"
+          },
+          {
+            "name": "Bruschetta",
+            "description": "Pão, alho, azeite, tomate cherry e manjericão",
+            "price": "5,90 €"
+          },
+          {
+            "name": "Caprese di Bufala",
+            "price": "9,90 €"
+          },
+          {
+            "name": "Focaccia",
+            "description": "Base de pizza com azeite e sal",
+            "price": "8,50 €"
+          },
+          {
+            "name": "Focaccia Aglio e Olio",
+            "price": "9,90 €"
+          },
+          {
+            "name": "Focaccia alla Parmigiana",
+            "price": "10,90 €"
+          }
+        ]
+      },
+      {
+        "title": "Carpaccio",
+        "items": [
+          {
+            "name": "Carpaccio",
+            "description": "Lombo de vitela laminado e parmesão",
+            "price": "12,90 €"
+          },
+          {
+            "name": "Carpaccio alla Rúcula",
+            "description": "Lombo de vitela laminado com rúcula e parmesão laminado",
+            "price": "13,90 €"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "saladas",
+    "number": "03",
+    "title": "Verdure e insalate",
+    "subtitle": "Frescas e leves",
+    "image": "/images/menu-salads.webp",
+    "imageAlt": "Salada caprese com tomate, mozzarella e manjericão",
+    "groups": [
+      {
+        "title": "Insalate",
+        "items": [
+          {
+            "name": "Insalata La Rúcula",
+            "description": "Rúcula com parmesão laminado e tomate cherry",
+            "price": "9,90 €"
+          },
+          {
+            "name": "Insalata Tropicale",
+            "description": "Alface, abacaxi, banana, kiwi, milho, fiambre e queijo",
+            "price": "11,90 €"
+          },
+          {
+            "name": "Insalata di Tonno",
+            "description": "Alface, atum, cebola, milho, azeitonas, tomate e orégãos",
+            "price": "11,90 €"
+          },
+          {
+            "name": "Insalata Niçoise",
+            "description": "Alface, tomate, batata, feijão-verde, atum, anchova, pimento assado, ovo e azeitonas",
+            "price": "12,90 €"
+          },
+          {
+            "name": "Insalata Pazza",
+            "description": "Alface, tomate, maçã, gorgonzola, mel e manjericão",
+            "price": "12,90 €"
+          },
+          {
+            "name": "Insalata Mare",
+            "description": "Alface, tomate, salmão fumado, pêra e miolo de camarão",
+            "price": "13,90 €"
+          },
+          {
+            "name": "Insalata Mista",
+            "description": "Alface, tomate, milho e cebola",
+            "price": "7,90 €"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pizzas",
+    "number": "04",
+    "title": "Pizze e calzoni",
+    "subtitle": "Cozidos no forno a lenha",
+    "image": "/images/menu-pizzas.webp",
+    "imageAlt": "Pizza La Rúcula acabada de servir",
+    "extraImages": [
+      {
+        "src": "/images/menu-pizza-extra.webp",
+        "alt": "Pizza quatro estações acabada de servir",
+        "number": "05"
+      },
+      {
+        "src": "/images/menu-calzone.webp",
+        "alt": "Calzone aberto com fiambre e queijo",
+        "number": "06"
+      }
+    ],
+    "groups": [
+      {
+        "title": "Pizze cotte nel forno a legna",
+        "items": [
+          {
+            "name": "Pizza La Rúcula",
+            "description": "Tomate, mozzarella, fiambre, mozzarella de búfala, tomate seco, rúcula e orégãos",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza Margherita",
+            "description": "Tomate, mozzarella e manjericão",
+            "price": "13,50 €"
+          },
+          {
+            "name": "Pizza Capri",
+            "description": "Tomate, mozzarella, presunto, tomate fresco e orégãos",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza Calabrese",
+            "description": "Tomate, mozzarella, salame picante e orégãos",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza ai Gamberi",
+            "description": "Tomate, mozzarella, camarão e orégãos",
+            "price": "15,50 €"
+          },
+          {
+            "name": "Pizza Tropicale",
+            "description": "Tomate, mozzarella, abacaxi, milho, fiambre, cogumelos e orégãos",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza Portoghese",
+            "description": "Tomate, mozzarella, fiambre, cebola, pimentos, alho e orégãos",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza del Maestro",
+            "description": "Mozzarella fresca, tomate fresco e rúcula",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza 4 Stagioni",
+            "description": "Tomate, mozzarella, fiambre, cogumelos, salame, ovo e orégãos",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza Bolognese",
+            "description": "Tomate, mozzarella, bolonhesa e parmesão",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza al Pesto",
+            "description": "Mozzarella e pesto",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza al Salmone",
+            "description": "Mozzarella e salmão",
+            "price": "15,50 €"
+          },
+          {
+            "name": "Pizza Queijo e Fiambre",
+            "description": "Tomate, mozzarella, fiambre e orégãos",
+            "price": "13,50 €"
+          },
+          {
+            "name": "Pizza Vegetariana",
+            "description": "Tomate, mozzarella, cebola, malagueta, alho e orégãos",
+            "price": "13,50 €"
+          },
+          {
+            "name": "Pizza Melanzana",
+            "description": "Mozzarella, beringela e alho",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza 4 Formaggi",
+            "description": "Mozzarella, ricotta, provolone e gorgonzola",
+            "price": "15,50 €"
+          },
+          {
+            "name": "Pizza Italiana",
+            "description": "Tomate, alcaparras, azeitonas, anchovas, alho e orégãos",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza al Tonno",
+            "description": "Tomate, mozzarella, atum, cebola, azeitonas e orégãos",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza ai Funghi",
+            "description": "Tomate, mozzarella, cogumelos e orégãos",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza Parma",
+            "description": "Tomate, mozzarella, presunto, rúcula, parmesão e orégãos",
+            "price": "15,50 €"
+          },
+          {
+            "name": "Pizza Puttanesca",
+            "description": "Tomate, mozzarella, cogumelos, fiambre e orégãos",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza Bacci",
+            "description": "Tomate, mozzarella, abacaxi e bacon",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Pizza del Pizzaiolo",
+            "description": "Tomate, mozzarella e três ingredientes à sua escolha",
+            "price": "15,50 €"
+          }
+        ]
+      },
+      {
+        "title": "Calzoni",
+        "items": [
+          {
+            "name": "Romano",
+            "description": "Mozzarella, fiambre e ovo",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Rimini",
+            "description": "Tomate, mozzarella, bacon, cebola, cogumelos e orégãos",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Napoli",
+            "description": "Mozzarella, ricotta, fiambre, ovo e salame",
+            "price": "14,50 €"
+          },
+          {
+            "name": "Ripieno",
+            "description": "Tomate, mozzarella, ricotta, salame, parmesão e manjericão",
+            "price": "14,50 €"
+          }
+        ]
+      },
+      {
+        "title": "Per bambini",
+        "items": [
+          {
+            "name": "Spaghetti alla Bolognese",
+            "price": "8,90 €"
+          },
+          {
+            "name": "Mini Pizza Queijo e Fiambre",
+            "description": "Tomate, mozzarella, fiambre e orégãos",
+            "price": "8,90 €"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "massas",
+    "number": "07",
+    "title": "Pasta e risotti",
+    "subtitle": "Os clássicos italianos",
+    "image": "/images/pasta.webp",
+    "imageAlt": "Massa italiana preparada na La Rúcula",
+    "extraImages": [
+      {
+        "src": "/images/menu-pasta-table.webp",
+        "alt": "Massa italiana e cocktails à mesa",
+        "number": "08"
+      }
+    ],
+    "groups": [
+      {
+        "title": "Pasta",
+        "items": [
+          {
+            "name": "Lasagna di Spinaci",
+            "description": "Lasanha recheada com espinafres e molho branco",
+            "price": "14,90 €"
+          },
+          {
+            "name": "Lasagna con Gamberoni",
+            "description": "Lasanha com gambas e molho branco",
+            "price": "15,90 €"
+          },
+          {
+            "name": "Lasagna alla Bolognese",
+            "description": "Lasanha com molho bolonhesa",
+            "price": "14,90 €"
+          },
+          {
+            "name": "Lasagna al Pollo",
+            "description": "Lasanha de frango com molho branco",
+            "price": "14,90 €"
+          },
+          {
+            "name": "Rondelle al Pollo",
+            "description": "Rondelli com frango e molho branco",
+            "price": "14,90 €"
+          },
+          {
+            "name": "Tortellone Ricotta e Spinaci",
+            "description": "Massa recheada com ricotta e espinafres, salteada em manteiga com nozes e sálvia",
+            "price": "15,90 €"
+          },
+          {
+            "name": "Rettangoli Salmone e Aneto",
+            "description": "Massa recheada com salmão e funcho, molho de alcaparras e cebolinho",
+            "price": "15,90 €"
+          },
+          {
+            "name": "Spaghetti alla Carbonara",
+            "description": "Esparguete com natas, bacon e ovo",
+            "price": "14,90 €"
+          },
+          {
+            "name": "Spaghetti ai Gamberi",
+            "description": "Esparguete salteado com gambas, tomate cherry, alho e parmesão",
+            "price": "15,90 €"
+          },
+          {
+            "name": "Spaghetti",
+            "description": "Molho à escolha",
+            "price": "14,90 €"
+          },
+          {
+            "name": "Penne",
+            "description": "Molho à escolha",
+            "price": "14,90 €"
+          },
+          {
+            "name": "Gnocchi",
+            "description": "Molho à escolha",
+            "price": "14,90 €"
+          },
+          {
+            "name": "Tagliatelle",
+            "description": "Molho à escolha",
+            "price": "14,90 €"
+          }
+        ]
+      },
+      {
+        "title": "Molhos à escolha",
+        "note": "Para spaghetti, penne, gnocchi e tagliatelle",
+        "compact": true,
+        "items": [
+          {
+            "name": "4 Formaggi",
+            "description": "Gorgonzola, ricotta, provolone e parmesão"
+          },
+          {
+            "name": "Bolognese",
+            "description": "Carne picada com molho de tomate"
+          },
+          {
+            "name": "Pomodoro",
+            "description": "Molho de tomate"
+          },
+          {
+            "name": "Napoletana",
+            "description": "Tomate, manjericão, bacon, cebola e cogumelos"
+          },
+          {
+            "name": "Aglio e Olio",
+            "description": "Alho, azeite e parmesão"
+          },
+          {
+            "name": "Bianco",
+            "description": "Molho branco"
+          },
+          {
+            "name": "Carbonara",
+            "description": "Natas com bacon e ovo"
+          },
+          {
+            "name": "Pesto",
+            "description": "Manjericão, pinhões, azeite e parmesão"
+          }
+        ]
+      },
+      {
+        "title": "Risotto",
+        "items": [
+          {
+            "name": "Ai Gamberi",
+            "price": "16,50 €"
+          },
+          {
+            "name": "Ai Funghi Porcini",
+            "price": "16,50 €"
+          },
+          {
+            "name": "Ai Pollo",
+            "price": "15,50 €"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "carni",
+    "number": "09",
+    "title": "Carni",
+    "subtitle": "Da grelha à mesa",
+    "image": "/images/menu-meat-herbs.webp",
+    "imageAlt": "Bife servido com ervas frescas",
+    "extraImages": [
+      {
+        "src": "/images/menu-meat-mushroom.webp",
+        "alt": "Bife com molho de cogumelos",
+        "number": "10"
+      }
+    ],
+    "groups": [
+      {
+        "title": "Carni",
+        "items": [
+          {
+            "name": "Picanha Naco",
+            "price": "17,50 €"
+          },
+          {
+            "name": "Filetto Pollo di Luciano",
+            "price": "15,50 €"
+          },
+          {
+            "name": "Filetto alla Parmigiana — Vazia",
+            "description": "Bife panado com mozzarella em molho de tomate",
+            "price": "17,50 €"
+          },
+          {
+            "name": "Filetto alla Parmigiana — Lombo",
+            "description": "Bife panado com mozzarella em molho de tomate",
+            "price": "25,50 €"
+          },
+          {
+            "name": "Filetto ai 4 Formaggi — Vazia",
+            "price": "17,50 €"
+          },
+          {
+            "name": "Filetto ai 4 Formaggi — Lombo",
+            "price": "25,50 €"
+          },
+          {
+            "name": "Filetto La Rúcula — Vazia",
+            "description": "Bife com vinagre balsâmico e rúcula",
+            "price": "17,50 €"
+          },
+          {
+            "name": "Filetto La Rúcula — Lombo",
+            "description": "Bife com vinagre balsâmico e rúcula",
+            "price": "25,50 €"
+          },
+          {
+            "name": "Filetto alla Tirolese — Vazia",
+            "description": "Bife com molho de manteiga, alho e salsa",
+            "price": "17,50 €"
+          },
+          {
+            "name": "Filetto alla Tirolese — Lombo",
+            "description": "Bife com molho de manteiga, alho e salsa",
+            "price": "25,50 €"
+          },
+          {
+            "name": "Filetto ai Funghi — Vazia",
+            "description": "Bife com molho branco e cogumelos",
+            "price": "17,50 €"
+          },
+          {
+            "name": "Filetto ai Funghi — Lombo",
+            "description": "Bife com molho branco e cogumelos",
+            "price": "25,50 €"
+          },
+          {
+            "name": "Filetto Voronoff — Vazia",
+            "description": "Bife com molho de mostarda",
+            "price": "17,50 €"
+          },
+          {
+            "name": "Filetto Voronoff — Lombo",
+            "description": "Bife com molho de mostarda",
+            "price": "25,50 €"
+          },
+          {
+            "name": "Filetto alla Millanese — Vazia",
+            "price": "17,50 €"
+          },
+          {
+            "name": "Filetto alla Millanese — Lombo",
+            "price": "25,50 €"
+          },
+          {
+            "name": "Filetto Grigliato — Vazia",
+            "price": "17,50 €"
+          },
+          {
+            "name": "Filetto Grigliato — Lombo",
+            "price": "25,50 €"
+          }
+        ]
+      },
+      {
+        "title": "Guarnição",
+        "note": "Escolha o acompanhamento",
+        "compact": true,
+        "items": [
+          {
+            "name": "Riso in Bianco"
+          },
+          {
+            "name": "Patate Fritte"
+          },
+          {
+            "name": "Spaghetti Aglio e Olio",
+            "description": "Alho, azeite e parmesão"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sobremesas",
+    "number": "11",
+    "title": "Dolci",
+    "subtitle": "Para terminar bem",
+    "image": "/images/menu-desserts.webp",
+    "imageAlt": "Cheesecake de frutos vermelhos da La Rúcula",
+    "groups": [
+      {
+        "title": "Dessert",
+        "items": [
+          {
+            "name": "Tiramisù",
+            "price": "5,90 €"
+          },
+          {
+            "name": "Torta al Cioccolato",
+            "price": "5,90 €"
+          },
+          {
+            "name": "Cheesecake",
+            "description": "Cheesecake de morango",
+            "price": "5,90 €"
+          },
+          {
+            "name": "Mousse al Cioccolato",
+            "price": "4,90 €"
+          },
+          {
+            "name": "Panna Cotta",
+            "description": "Doce de nata com molho de morangos",
+            "price": "4,90 €"
+          },
+          {
+            "name": "Gelati by Artisani",
+            "description": "Máximo de 2 sabores: baunilha, chocolate, morango e lima La Rúcula",
+            "price": "5,90 €"
+          },
+          {
+            "name": "Frutta Tropicale",
+            "description": "Abacaxi, manga ou mamão",
+            "price": "5,90 €"
+          },
+          {
+            "name": "Macedónia di Frutta",
+            "price": "4,90 €"
+          }
+        ]
+      },
+      {
+        "title": "Focacce dolci",
+        "items": [
+          {
+            "name": "Nutella — duas pessoas",
+            "price": "11,90 €"
+          },
+          {
+            "name": "Banana e Canela — duas pessoas",
+            "price": "11,90 €"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bebidas",
+    "number": "12",
+    "title": "Bebidas",
+    "subtitle": "Para acompanhar",
+    "image": "/images/menu-drinks.webp",
+    "imageAlt": "Cocktails servidos no bar da La Rúcula",
+    "groups": [
+      {
+        "title": "Bebidas",
+        "note": "A carta completa de bebidas está disponível no restaurante",
+        "items": [
+          {
+            "name": "Café",
+            "price": "1,40 €"
+          }
+        ]
+      }
+    ]
+  }
+]
